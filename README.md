@@ -1,6 +1,7 @@
 # FullStack Skill-3 – Working with HQL: Sorting, Pagination & Aggregates
 
-**Student:** Y. AdithyaCharan | **ID:** 2400080194
+**Student:** M. Pradeepteja | **ID:** 2400080051
+
 
 ## Overview
 Extends the Hibernate module from Skill-2 to perform advanced data retrieval using HQL
